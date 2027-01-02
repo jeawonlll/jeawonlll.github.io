@@ -1,10 +1,130 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <meta charset="UTF-8">
-    <title>환영합니다</title>
-</head>
-<body>
-    <h1>Hello GitHub Pages!</h1>
-</body>
-</html>
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jaewon Jang — Projects, Talks &amp; Papers</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#172438;--body:#44546a;--blue:#2356c7;--line:#dce3eb;--muted:#586a81;--bar:70px;scroll-padding-top:calc(var(--bar) + 20px);scroll-behavior:smooth}
+body{margin:0;color:var(--ink);background:white;font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,"Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere;letter-spacing:-.025em}
+a{color:inherit;text-decoration:none}a,button,summary{touch-action:manipulation}
+:focus-visible{outline:3px solid #4276df;outline-offset:4px}
+main,.bar,footer{width:min(936px,89%);margin:auto}
+header{position:sticky;top:0;z-index:2;background:#fffffff7;border-bottom:1px solid var(--line)}
+.bar,nav,.row,footer,.link,.pdf,button{display:flex;align-items:center}
+.bar,.row,footer{justify-content:space-between}
+.bar{height:var(--bar)}
+.logo{font:bold 30px Georgia;letter-spacing:-2px}
+.logo span,.link,a:hover,nav a.active,summary:hover b,details[open] b{color:var(--blue)}
+nav{height:100%;gap:32px;font-size:14px;font-weight:600;letter-spacing:0}
+nav a{display:grid;align-items:center;height:100%;position:relative}
+nav a.active:after{content:"";position:absolute;bottom:-1px;left:0;right:0;height:3px;background:var(--blue)}
+h1,h2,h3,p{margin:0}
+#home{display:grid;grid-template-columns:1fr 210px;gap:6%;align-items:center;padding:64px 0 70px}
+h1{font-size:48px;line-height:1.3;letter-spacing:-.065em}
+h1 span{font:32px Georgia,serif;letter-spacing:-.04em;color:#4a5c76;margin-left:9px;white-space:nowrap}
+.bio{max-width:565px;margin:17px 0 12px;line-height:1.9;color:#334359}
+.edu,.row small,footer,.date,.venue{font-size:14px;color:var(--muted)}
+.edu span{white-space:nowrap}
+.edu span+span:before{content:"·";margin:0 9px}
+.link,.pdf,button{gap:8px;width:fit-content;font-size:14px;font-weight:600;min-height:44px}
+.link{margin-top:9px;letter-spacing:0}.link:hover,footer a:hover{text-decoration:underline;text-underline-offset:4px}
+.portrait{overflow:hidden;border-radius:50%;background:#e8effa;aspect-ratio:1;margin-right:6px}
+.portrait img{display:block;width:100%;height:auto;mix-blend-mode:multiply;transform:scale(1.04);transform-origin:50% 10%}
+.row{border-bottom:1.5px solid var(--ink);padding-bottom:12px;align-items:baseline}
+h2{font:normal 38px/1.25 Georgia,serif;letter-spacing:-.045em}
+.row small{font-size:13px}
+details{border-bottom:1px solid var(--line)}
+summary{display:grid;grid-template-columns:156px 1fr 26px;gap:20px;align-items:baseline;padding:23px 0;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+.date,time{font-variant-numeric:tabular-nums;letter-spacing:0;white-space:nowrap}
+.date sup{color:var(--blue);font-size:13px;margin-left:3px;line-height:0}
+b{display:block;font-size:19px;line-height:1.55;letter-spacing:-.045em}
+summary p,details article,.description{font-size:15px;color:var(--body);line-height:1.8}
+summary p{margin-top:5px}
+summary:after{content:"";width:22px;height:22px;align-self:start;margin-top:4px;background:linear-gradient(currentColor,currentColor) center/13px 1.5px no-repeat,linear-gradient(currentColor,currentColor) center/1.5px 13px no-repeat;color:var(--muted)}
+details[open] summary:after{background-size:13px 1.5px,0 0;color:var(--blue)}
+details article{margin:0 46px 24px 176px;padding:12px 18px;background:#f5f8fc;border-left:2px solid #adc6f4}
+.period,.note{display:block;font-size:13px;color:var(--muted);margin-top:10px}
+.note{margin-top:14px}
+button{margin:14px auto 0;padding:9px 18px;cursor:pointer;color:var(--blue);border:1px solid #cbd8ef;background:white;border-radius:8px;font-family:inherit}
+button:hover{background:#eff5ff}
+#talks{margin:64px 0 80px}
+.talk{display:grid;grid-template-columns:156px 1fr;gap:20px;padding:26px 0}
+time{font-size:14px;color:var(--blue)}
+h3{font-size:23px;letter-spacing:-.045em;line-height:1.5;margin:6px 0 0}
+.subtitle{font-size:16px;color:var(--body)}
+.description{max-width:660px;margin:14px 0 18px}
+.pdf{background:var(--blue);color:white;border-radius:8px;padding:9px 16px}
+.pdf:hover{background:#153e9f;color:white}
+footer{border-top:1px solid var(--line);padding:20px 0 32px;font-size:13px}
+@media(max-width:820px){
+#home{grid-template-columns:1fr 160px;gap:4%}
+.edu span{display:block}.edu span+span:before{display:none}
+summary{grid-template-columns:135px 1fr 22px;gap:12px}
+details article{margin-left:147px}.talk{grid-template-columns:135px 1fr;gap:12px}}
+@media(max-width:680px){
+:root{--bar:60px}nav{gap:20px;font-size:13px}
+#home{display:block;position:relative;padding:38px 0 42px}
+.portrait{position:absolute;right:0;top:34px;width:clamp(76px,23vw,100px);margin:0}
+h1{font-size:35px}h1 span{display:block;margin:3px 0 0;font-size:24px}
+.bio{margin-top:26px;font-size:15px}.edu{font-size:13px}
+h2{font-size:32px}.row{padding-bottom:10px}
+summary{grid-template-columns:1fr 22px;gap:5px 10px;padding:19px 0}
+.date{grid-column:1;font-size:13px;color:var(--blue)}
+summary div{grid-column:1}summary:after{grid-column:2;grid-row:2;margin-top:2px}
+b{font-size:17px}summary p,details article,.description{font-size:14px}
+details article{margin:0 0 20px;padding:12px}
+.note,.period{font-size:12px}button{margin-top:20px}
+#talks{margin:46px 0}.talk{display:block;padding:20px 0}
+.venue{margin-top:5px;font-size:13px}h3{font-size:21px}.subtitle{font-size:15px}
+}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}
+summary ul,.description ul{padding-left:1.18em;margin:6px 0 0;color:var(--body);font-size:15px;line-height:1.7}li::marker{color:#5274ad;font-size:.84em}summary b{ text-wrap:pretty }@media(max-width:680px){summary ul,.description ul{font-size:14px}} .talk + .talk{border-top:1px solid var(--line)}
+.profiles{display:flex;gap:22px}.group{font-size:16px;color:var(--muted);margin:28px 0 0}.paper{padding:18px 0}.paper a{font-size:17px;font-weight:600;line-height:1.55}.paper .venue{margin:5px 0 0;letter-spacing:0}.paper time{display:block}@media(max-width:680px){nav{gap:14px;font-size:12px}.paper time{margin-bottom:4px}.paper a{font-size:16px}} .paper a{font-weight:400;letter-spacing:0;line-height:1.55;color:var(--blue)}.paper a:hover{text-decoration:underline}.authors{margin-top:7px;font-size:15px;line-height:1.7;color:var(--body);letter-spacing:0;text-wrap:pretty}.authors strong{color:var(--ink);font-weight:700;white-space:nowrap}.paper .venue{font-style:italic}@media(max-width:680px){.authors{font-size:14px}}
+@media(max-width:400px){.profiles{gap:14px;flex-wrap:wrap}.profiles .link{font-size:13px}}#home{padding-bottom:28px;row-gap:28px}.identity{margin-top:12px;color:var(--blue);font-size:16px;font-weight:600}.identity span{display:inline-block;color:var(--body);font-weight:400;margin-left:12px;font-size:15px}.cv{grid-column:1/-1;border-top:1px solid var(--line);margin-bottom:28px}.cv summary{grid-template-columns:1fr auto 26px;gap:18px;align-items:center;padding:15px 0}.cv summary:after{grid-row:1;grid-column:3;align-self:center;margin:0}.cv summary span,.cvgroup li>span,.cvgroup small{font-size:14px;color:var(--muted);font-weight:400;letter-spacing:0}.cv summary strong{font-size:17px}.cv summary:hover strong,.cv details[open] strong{color:var(--blue)}.cvgroup{padding:8px 0 18px}.cvgroup h3{font-size:15px;color:var(--blue);letter-spacing:0}.cvgroup ul{padding:0;list-style:none;margin:6px 0}.cvgroup li{display:grid;grid-template-columns:176px 1fr;padding:9px 0;font-weight:600;letter-spacing:0}.cvgroup small{display:block}.cvgroup li>span{font-variant-numeric:tabular-nums}
+@media(max-width:680px){.identity{margin-top:24px}.identity span{font-size:13px;margin-left:8px}.bio{margin-top:10px}.cv{margin:20px 0 12px}.cv summary{gap:6px;grid-template-columns:1fr auto 20px}.cv summary strong{font-size:15px}.cv summary span{font-size:12px}.cvgroup li{grid-template-columns:1fr;gap:2px;font-size:15px}.cvgroup li>span,.cvgroup small{font-size:13px}.cvgroup li>span{color:var(--blue)}.cvgroup h3{overflow-wrap:anywhere}}
+@media(max-width:380px){.identity span{display:block;margin:3px 0 0;font-size:14px}} .cv summary strong{font-size:14px;font-weight:600}.activities{list-style:none;margin:0 0 14px;padding:0}.activities li{display:grid;grid-template-columns:120px 1fr auto;align-items:baseline;padding:6px 0;gap:10px;font-size:14px;letter-spacing:-.02em}.activities time,.activities small{font-size:13px;color:var(--muted)}.activities time{font-variant-numeric:tabular-nums}.activities li+li{border-top:1px solid #eff2f6}@media(max-width:760px){.activities li{grid-template-columns:78px 1fr;gap:5px;font-size:13px}.activities time{font-size:12px}.activities small{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.activities span{white-space:nowrap;overflow:auto;scrollbar-width:thin}}@media(max-width:390px){.activities li{font-size:12px;letter-spacing:-.04em;grid-template-columns:68px 1fr}.activities time{font-size:11px}} </style>
+<header><div class="bar"><a class="logo" href="#home" aria-label="Jaewon Jang 홈">J<span>.</span></a><nav aria-label="주요 메뉴"><a href="#home">Home</a><a href="#projects">Projects</a><a href="#talks">Talks &amp; Papers</a></nav></div></header>
+<main>
+<section id="home"><div><h1>장재원 <span>Jaewon Jang</span></h1><p class="identity">Data Analyst <span>의학통계 · RWE 데이터 분석 · AI</span></p><p class="bio">건강보험 청구자료와 진료기록을 분석하고, 건강 데이터의 변화를 쉽게 설명하는 AI 도구를 만듭니다.</p><div class="profiles"><a class="link" href="https://github.com/jeawonlll">GitHub ↗</a><a class="link" href="https://orcid.org/0000-0003-3279-1751" target="_blank" rel="noopener noreferrer">ORCID ↗</a><a class="link" href="https://www.linkedin.com/in/재원-장-0253b217b/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></div><div class="portrait"><img src="portrait.jpg" alt="장재원" width="220" height="220"></div><div class="cv"><details><summary><strong>교육 및 학술활동</strong><span>8건</span></summary><ul class="activities"><li><time datetime="2026-11-22">2026.11.22</time><span>AWS Community Day 2026</span><small>강연 참석</small></li>
+<li><time datetime="2026-11-21">2026.11.21</time><span>PyTorch Day Korea 2026</span><small>현장 참석</small></li>
+<li><time datetime="2026-07-25">2026.07.25</time><span>가짜연구소 PseudoCon 2026</span><small>현장 참석</small></li>
+<li><time datetime="2026-06-06">2026.06.06</time><span>데이터야놀자 2026</span><small>현장 참석</small></li>
+<li><time datetime="2025-03">2025.03</time><span>부스트코스 Generative AI 2025</span><small>네이버 커넥트재단 · 코칭스터디</small></li>
+<li><time datetime="2024-06">2024.06</time><span>부스트코스 Let’s AI 2024</span><small>네이버 커넥트재단 · 코칭스터디</small></li>
+<li><time datetime="2022-12">2022.12</time><span>생체신호·EMR 인공지능 전문가 양성과정</span><small>한국보건복지인재원 · 1기 · 216시간</small></li>
+<li><time datetime="2022-12">2022.12</time><span>의료인공지능 PM 양성과정</span><small>한국보건복지인재원 · 1기</small></li></ul></details></div></section>
+<section id="projects"><div class="row"><h2>Projects</h2><small>14개 · 시작일 최신순</small></div>
+<details><summary><span class="date">2026.10 – 2026.12</span><div><b>암 환자 온라인 커뮤니티 게시글을 활용한 치료 단계별 돌봄 요구 분석</b><ul><li>환자와 보호자의 돌봄 요구 비교</li><li>치료 단계별 정보 안내 화면 설계</li></ul></div></summary><article>커뮤니티에 공개된 글을 환자와 보호자가 쓴 글로 나누고, 진단부터 치료 후까지 시기별로 어떤 도움이 필요한지 살펴봤습니다. 치료법 선택, 부작용 관리, 재발에 대한 걱정처럼 반복해서 등장하는 주제를 바탕으로 필요한 정보를 찾을 수 있는 화면을 설계했습니다.</article></details>
+<details><summary><span class="date">2026.10 – 2026.12</span><div><b>연속혈당 예측에서 TimesFM과 Gluformer의 성능 비교</b><ul><li>같은 혈당 기록으로 두 모델의 예측 오차 비교</li><li>두 예측값을 평균했을 때의 정확도 평가</li></ul></div></summary><article>여러 종류의 시계열에 쓰이는 TimesFM과 혈당 예측에 특화된 Gluformer에 같은 혈당 기록을 입력했습니다. 개인별 추가 학습 없이 두 모델을 실행한 뒤, 각 예측값과 두 값의 평균이 실제 측정값에서 얼마나 벗어나는지 비교했습니다.</article></details>
+<details><summary><span class="date">2026.09 – 2026.12</span><div><b>반복측정자료의 중도탈락 보정을 위한 응답성향 추정 모형 비교</b><ul><li>중도탈락 보정에 쓰는 응답 확률 예측</li><li>시점 효과와 집단 효과의 추정 오차 비교</li></ul></div></summary><article>석사논문에서 다룬 분석을 재현하고, 참여자의 이전 기록으로 다음 조사에 응답할 확률을 예측하는 모형을 바꿔 봤습니다. 응답할 가능성이 낮았던 사람의 관측값에 더 큰 비중을 주는 가중 일반화추정방정식(GEE)을 적용했습니다. 시간에 따른 변화와 집단 간 차이를 각각 얼마나 정확히 추정하는지 살펴봤습니다.</article></details>
+<details><summary><span class="date">2026.08 – 2026.12</span><div><b>건강 상담 멀티에이전트 시스템의 개인정보 최소 공유 설계</b><ul><li>질문별 필수 정보 선별 및 비식별 처리</li><li>합성 건강 기록으로 정보 전달 과정 검증</li></ul></div></summary><article>개인 기록을 정리하는 AI와 분야별 질문에 답하는 AI의 역할을 나눴습니다. 질문에 필요한 기록만 고르고 개인을 알아볼 수 있는 정보를 제거한 뒤, 각 AI에 필요한 내용만 전달하는 과정을 가상 데이터로 시험하고 있습니다.</article></details>
+<details><summary><span class="date">2026.06 – 2026.12</span><div><b>건강 지표의 전후 변화 평가를 위한 회귀분석 및 민감도 분석 자동화</b><ul><li>건강 지표의 전후 변화량 계산</li><li>분석 기준별 결과표 자동 생성</li></ul></div></summary><article>두 시점의 건강 지표를 비교하고, 다른 요인을 고려했을 때 차이가 얼마나 달라지는지 회귀분석으로 살펴봤습니다. 분석 기준을 바꿔도 같은 결론이 나오는지 확인할 수 있도록 예시 데이터로 분석을 반복하고 결과를 한 표에 나란히 정리했습니다.</article></details>
+<div id="more" hidden><details><summary><span class="date">2026.06 – 2026.12</span><div><b>스마트워치 심박 이상 알림과 연계한 자가문진 앱 설계</b><ul><li>심박 이상 알림 직후 증상 기록</li><li>상담 기관 선택 화면 구현</li></ul></div></summary><article>심박 이상 알림을 받은 사용자가 당시 몸 상태를 간단한 질문에 답하며 기록하도록 앱 시안을 만들었습니다. 문진을 마치면 상담할 수 있는 의료기관을 살펴보고 한 곳을 선택하도록 구성했습니다.</article></details>
+<details><summary><span class="date">2026.01 – 2026.02</span><div><b>문진·의료영상 검토·진료기록 요약을 통합한 AI 진료 지원 도구</b><ul><li>문진 답변과 의료 영상 통합 조회</li><li>AI 요약문과 원본 진료기록 연결</li></ul></div></summary><article>진료 전에는 환자의 문진 답변을 정리하고, 진료 중에는 의료 영상과 관련 정보를 함께 볼 수 있는 웹 앱을 만들었습니다. 진료 후에는 AI가 작성한 요약에서 근거가 된 원문을 찾아 내용을 대조할 수 있게 했습니다.</article></details>
+<details><summary><span class="date">2025.08 – 2026.01</span><div><b>연속혈당측정(CGM) 데이터 분석 보고서 자동화를 위한 AI 에이전트 개발</b><ul><li>시간에 따른 혈당 변화 분석</li><li>분석 결과를 설명하는 보고서 자동 작성</li></ul></div></summary><article>연속혈당측정기에 쌓인 기록을 분석하고 그 결과를 글로 설명하는 과정을 LangChain으로 구현했습니다. 분석 결과에 맞춰 화면에 보여줄 항목을 구성했습니다.</article></details>
+<details><summary><span class="date">2024.08 – 2026.01</span><div><b>헬스케어 챗봇의 대화 로그 기반 응답 품질 평가 자동화</b><ul><li>대화 기록에서 오류 사례 탐지 및 답변 평가</li><li>챗봇 응답 시간 단축</li></ul></div></summary><article>프로젝트 관리를 맡은 뒤 엔지니어로 참여했습니다. 대화 기록에서 문제가 된 답변을 찾아 반복해서 평가할 수 있게 만들었습니다. 외부 도구를 호출할 때 쓰는 모델과 응답 길이를 조정해 사용자의 대기 시간도 줄였습니다.</article></details>
+<details><summary><span class="date">2024.01 – 2024.04</span><div><b>다기관 연합학습 기반 암 환자 예후 예측 연구</b><ul><li>병원별 학습 결과를 통합하는 공동 연구 주도</li><li>참여 기관 간 연구 설계 및 일정 조율</li></ul></div></summary><article>각 병원이 자체 진료기록으로 모델을 학습하고 학습 결과만 모으는 방식을 적용했습니다. 참여 병원들과 연구 범위와 목표를 정하고 분석 일정을 조율했습니다. 공동 연구 결과를 정리해 학술 행사 발표 준비도 지원했습니다.</article></details>
+<details><summary><span class="date">2022</span><div><b>심근경색 위험 예측을 위한 의료기기 소프트웨어(SaMD) 개발</b><ul><li>예측 결과의 임상 활용 방안 검토</li><li>분석·개발 프로젝트 관리</li></ul></div></summary><article>의료진이 진료 중 예측 결과를 어떻게 활용할지 논의했습니다. 이를 바탕으로 데이터 분석과 소프트웨어 개발이 이어지도록 두 작업을 조율했습니다.</article></details>
+<details><summary><span class="date">2020 – 2021</span><div><b>건강보험 청구자료를 활용한 실사용근거(RWE) 분석</b><ul><li>연구 대상에 맞는 청구 기록 추출 및 분석</li><li>의료진·연구진 대상 결과 해설</li></ul></div></summary><article>연구 질문에 맞춰 공공 건강보험 청구자료에서 필요한 기록을 골라 정리한 뒤 R, SAS, SQL로 분석했습니다. 결과를 표와 그래프로 만들고 의료진과 연구진에게 그 의미를 설명했습니다.</article></details>
+<details><summary><span class="date">2018.03 – 2019.08</span><div><b>진행성·전이성 비소세포폐암 환자의 면역관문억제제 효과 및 안전성 평가</b><ul><li>면역항암제 투여 환자의 진료기록 분석 연구 참여</li><li>치료 효과와 부작용 검토</li></ul></div></summary><article>면역관문억제제는 면역세포가 암세포를 공격하도록 돕는 치료제입니다. 이 약을 투여받은 환자들의 기존 진료기록을 바탕으로 치료 효과와 부작용을 살펴보는 연구에 참여했습니다.</article></details>
+<details><summary><span class="date">2017.04 – 2017.12</span><div><b>국민건강영양조사 설문자료의 항목 무응답 대체 방법 연구</b><ul><li>응답이 누락된 설문 항목 확인</li><li>다른 문항의 답변을 이용한 누락값 추정 방법 검토</li></ul></div></summary><article>설문 참여자가 일부 문항을 건너뛰었을 때, 나머지 답변을 단서로 빠진 값을 추정하는 방법을 연구했습니다. 예를 들어 여러 질문 중 하나만 비어 있다면 그 사람이 이미 답한 다른 항목의 정보를 활용하는 방식입니다.</article></details></div><button aria-controls="more" aria-expanded="false">프로젝트 9개 더 보기 ↓</button></section>
+<section id="talks"><div class="row"><h2>Talks &amp; Papers</h2></div><h3 class="group">발표와 세미나</h3><article class="talk"><time datetime="2026-11-03">2026.11.03</time><div><p class="venue">제2회 ASP Network Symposium · 분당서울대학교병원</p><h3>생성형 AI의 실무 활용</h3><p class="subtitle">일상적 사용에서 업무 위임과 검증까지</p><div class="description"><ul><li>학회 일정 탐색과 데이터 분석 코드 작성 자동화</li><li>석사논문 실험 재설계와 AI가 만든 결과의 검증</li></ul></div><a class="pdf" href="https://drive.google.com/file/d/1l3BtxubAv7sjixNSp9gWYBZ35dFynJiD/view" target="_blank" rel="noopener noreferrer" aria-label="생성형 AI의 실무 활용 발표자료 PDF 보기 (새 탭)">발표자료 PDF 보기 ↗</a></div></article>
+<article class="talk"><time datetime="2016-07-16">2016.07.16</time><div><p class="venue">제3회 투빅스 데이터 분석 컨퍼런스 · 팀 프로젝트 발표 준비 참여</p><h3>유기 동물을 부탁해! — 유기동물 입양 가능성 예측과 관련 요인 분석</h3><div class="description"><ul><li>동물보호관리시스템 기록 약 17만 건을 활용한 입양 예측 모델 비교</li><li>보호소 지역, 중성화 여부, 질병 유무에 따른 입양률 차이 분석</li></ul></div><a class="pdf" href="https://www.youtube.com/watch?v=1qU0dGlgZ0c" target="_blank" rel="noopener noreferrer" aria-label="유기 동물을 부탁해! 팀 발표 영상 보기 (YouTube, 새 탭)">팀 발표 영상 보기 ↗</a></div></article><h3 class="group">논문과 워킹페이퍼</h3><article class="talk paper"><time datetime="2020-10">2020.10</time><div><a href="https://doi.org/10.1111/1440-1681.13367" target="_blank" rel="noopener noreferrer">Baseline, delta, and achieved low-density lipoprotein cholesterol levels and cardiovascular risk in patients on statin therapy: A post-hoc resampling mediation analysis of treating new targets [TNT] trial ↗</a><p class="authors">Myung Han Hyun, <strong>Jae Won Jang</strong>, Eunmi Lee, Hyonggin An, Hong Seog Seo</p><p class="venue">Clinical and Experimental Pharmacology and Physiology</p></div></article><article class="talk paper"><time datetime="2020-06">2020.06</time><div><a href="https://doi.org/10.1111/1440-1681.13272" target="_blank" rel="noopener noreferrer">Risk of insulin resistance with statin therapy in individuals without dyslipidemia: A propensity-matched analysis in a registry population ↗</a><p class="authors">Myung Han Hyun, <strong>Jae Won Jang</strong>, Byoung Geol Choi, Jin Oh Na, Cheol Ung Choi, Jin Won Kim, Eung Ju Kim, Seung-Woon Rha, Chang Gyu Park, Eunmi Lee, Hong Seog Seo</p><p class="venue">Clinical and Experimental Pharmacology and Physiology</p></div></article><article class="talk paper"><time datetime="2019-12">2019.12</time><div><a href="https://journals.lww.com/md-journal/Fulltext/2019/12200/The_low_density_lipoprotein_cholesterol_lowering.95.aspx" target="_blank" rel="noopener noreferrer">The low-density lipoprotein cholesterol lowering is an ineffective surrogate marker of statin responsiveness to predict cardiovascular outcomes: The 10-year experience of matched population (a STROBE-compliant article) ↗</a><p class="authors">Myung Han Hyun, <strong>Jae Won Jang</strong>, Byoung Geol Choi, Jin Oh Na, Cheol Ung Choi, Jin Won Kim, Eung Ju Kim, Seung-Woon Rha, Chang Gyu Park, Eunmi Lee, Hong Seog Seo</p><p class="venue">Medicine · 98(51), e18510</p></div></article><article class="talk paper"><time datetime="2017-12">2017.12</time><div><a href="https://kiss.kstudy.com/Detail/Ar?key=3621265" target="_blank" rel="noopener noreferrer">빅데이터를 이용한 딥러닝 기반의 기업 부도예측 연구 ↗</a><p class="authors">오세경, 최정원, <strong>장재원</strong></p><p class="venue">한국금융연구원 · Working Paper</p></div></article></section>
+</main><footer><span>© Jaewon Jang</span><a href="#home">맨 위로 ↑</a></footer>
+<script>
+const more=document.querySelector('#more'),button=document.querySelector('button');
+button.onclick=()=>{more.hidden=!more.hidden;button.setAttribute('aria-expanded',String(!more.hidden));button.textContent=more.hidden?'프로젝트 9개 더 보기 ↓':'접기 ↑';if(!more.hidden)more.querySelector('summary').focus({preventScroll:true});else button.scrollIntoView({block:'center'})};
+const links=document.querySelectorAll('nav a');
+const sections=Array.from(links,a=>document.querySelector(a.hash));
+function highlight(){
+ const atEnd=scrollY+innerHeight>=document.documentElement.scrollHeight-3;
+ const index=atEnd && scrollY>0 ? 2 : sections[2].getBoundingClientRect().top<=110 ? 2 : sections[1].getBoundingClientRect().top<=110 ? 1 : 0;
+ links.forEach((a,i)=>{a.classList.toggle('active',i===index);if(i===index)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});
+}
+addEventListener('scroll',highlight,{passive:true});
+addEventListener('resize',highlight);
+new ResizeObserver(highlight).observe(document.body);
+highlight();
+</script></html>
